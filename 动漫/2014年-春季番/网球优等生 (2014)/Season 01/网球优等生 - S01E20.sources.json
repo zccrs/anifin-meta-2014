@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "10d2c7999ab4",
+  "title": "网球优等生",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/网球优等生 (2014)",
+  "season": 1,
+  "episode": 20,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "网球优等生 第20话 肉包子与炒面",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-08-18",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep29951",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1471231
+      },
+      "episode": 20,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 20,
+        "ep_id": 29951,
+        "cid": 15131722,
+        "bvid": "BV1Lq4y167QV",
+        "season_id": 1651,
+        "title": "20",
+        "long_title": "肉包子与炒面",
+        "duration_ms": 1471231
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

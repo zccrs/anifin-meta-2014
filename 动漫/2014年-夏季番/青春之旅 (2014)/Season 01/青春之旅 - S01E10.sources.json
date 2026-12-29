@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "5b2ccd864686",
+  "title": "青春之旅",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/青春之旅 (2014)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "青春之旅 第10话 PAGE.10",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-09-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep80099",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 80099,
+        "cid": 24929723,
+        "bvid": "BV1H3411t7pk",
+        "season_id": 59,
+        "title": "10",
+        "long_title": "PAGE.10",
+        "duration_ms": 1420000
+      }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【7月】青春之旅 10",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1bx411K7W6",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "哔哩哔哩番剧",
+        "play": 652861,
+        "duration_ms": 1419000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1bx411K7W6",
+        "title": "【7月】青春之旅 10",
+        "long_title": "",
+        "duration_ms": 1419000,
+        "author": "哔哩哔哩番剧",
+        "play": 652861
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

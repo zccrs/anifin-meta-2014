@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "ceecf19c88cd",
+  "title": "怪盗Joker",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/怪盗Joker (2014)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "怪盗JOKER 第一季 第1话 奇迹的怪盗（Miracle Maker）现身！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-10-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep29019",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1481000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 29019,
+        "cid": 514469523,
+        "bvid": "BV1Nx411P7ji",
+        "season_id": 1569,
+        "title": "1",
+        "long_title": "奇迹的怪盗（Miracle Maker）现身！",
+        "duration_ms": 1481000
+      }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【国语】怪盗JOKER1-1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1nW411B7tK",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "爱看动漫的夜木喵",
+        "play": 34093,
+        "duration_ms": 1480000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1nW411B7tK",
+        "title": "【国语】怪盗JOKER1-1",
+        "long_title": "",
+        "duration_ms": 1480000,
+        "author": "爱看动漫的夜木喵",
+        "play": 34093
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b17439537d0a",
+  "title": "世嘉硬件女孩",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/世嘉硬件女孩 (2014)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "世嘉硬件女孩 第6话 中心老师的期中考试",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-11-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep14993",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 681000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 14993,
+        "cid": 2605379,
+        "bvid": "BV1mx411P7MW",
+        "season_id": 321,
+        "title": "6",
+        "long_title": "中心老师的期中考试",
+        "duration_ms": 681000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

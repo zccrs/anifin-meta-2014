@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "840bb40577fd",
+  "title": "妖怪手表",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/妖怪手表 (2014)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【日语中字】妖怪手表！ 第6集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1pus16cEoN",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "无尽的世界Endless",
+        "play": 1673,
+        "duration_ms": 2085000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1pus16cEoN",
+        "title": "【日语中字】妖怪手表！ 第6集",
+        "long_title": "",
+        "duration_ms": 2085000,
+        "author": "无尽的世界Endless",
+        "play": 1673
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

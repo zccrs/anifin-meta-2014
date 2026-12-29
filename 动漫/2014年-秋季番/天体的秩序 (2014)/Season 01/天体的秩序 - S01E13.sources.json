@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "1cfe0b20ce3e",
+  "title": "天体的秩序",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/天体的秩序 (2014)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "天体的秩序 第13话 自起始之空重新开始",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-12-28",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep27915",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1441000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 27915,
+        "cid": 238533146,
+        "bvid": "BV1mx411w7o8",
+        "season_id": 296,
+        "title": "13",
+        "long_title": "自起始之空重新开始",
+        "duration_ms": 1441000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

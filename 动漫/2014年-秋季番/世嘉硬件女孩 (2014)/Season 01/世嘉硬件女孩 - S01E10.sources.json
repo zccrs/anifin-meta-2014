@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b17439537d0a",
+  "title": "世嘉硬件女孩",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/世嘉硬件女孩 (2014)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "世嘉硬件女孩 第10话 坏掉的街头涂鸦",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-12-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep25533",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 680000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 25533,
+        "cid": 2743958,
+        "bvid": "BV1wx411N7hS",
+        "season_id": 321,
+        "title": "10",
+        "long_title": "坏掉的街头涂鸦",
+        "duration_ms": 680000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

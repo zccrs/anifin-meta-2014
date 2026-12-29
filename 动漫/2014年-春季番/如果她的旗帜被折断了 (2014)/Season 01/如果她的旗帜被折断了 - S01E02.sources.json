@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "8b90c1f6e91e",
+  "title": "如果她的旗帜被折断了",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/如果她的旗帜被折断了 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "如果她的旗帜被折断了 第2话 宿舍里有姐姐 请等到明天",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-05-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep105016",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1440565
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 105016,
+        "cid": 16437119,
+        "bvid": "BV1CF411h7Jq",
+        "season_id": 4201,
+        "title": "2",
+        "long_title": "宿舍里有姐姐 请等到明天",
+        "duration_ms": 1440565
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

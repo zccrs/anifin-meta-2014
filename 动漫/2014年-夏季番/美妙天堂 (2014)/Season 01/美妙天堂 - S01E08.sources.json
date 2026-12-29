@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "736d9a2d4265",
+  "title": "美妙天堂",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/美妙天堂 (2014)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "美妙天堂第1季第8集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15J4m1G7a1",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "小嘉の追番日记",
+        "play": 50691,
+        "duration_ms": 1436000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15J4m1G7a1",
+        "title": "美妙天堂第1季第8集",
+        "long_title": "",
+        "duration_ms": 1436000,
+        "author": "小嘉の追番日记",
+        "play": 50691
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

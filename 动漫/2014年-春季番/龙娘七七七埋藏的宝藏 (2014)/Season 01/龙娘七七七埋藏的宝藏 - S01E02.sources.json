@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "c2e4c04af8ea",
+  "title": "龙娘七七七埋藏的宝藏",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/龙娘七七七埋藏的宝藏 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "龙娘七七七埋藏的宝藏 第2话 七重岛第三高中・冒险部",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-04-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4451",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1376446
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 4451,
+        "cid": 80004805,
+        "bvid": "BV1Ff4y1K76d",
+        "season_id": 193,
+        "title": "2",
+        "long_title": "七重岛第三高中・冒险部",
+        "duration_ms": 1376446
+      }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4月】龙娘七七七埋藏的宝藏 02",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1yx411K7mu",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "哔哩哔哩番剧",
+        "play": 660351,
+        "duration_ms": 1380000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1yx411K7mu",
+        "title": "【4月】龙娘七七七埋藏的宝藏 02",
+        "long_title": "",
+        "duration_ms": 1380000,
+        "author": "哔哩哔哩番剧",
+        "play": 660351
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

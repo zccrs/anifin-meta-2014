@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "57c16866d902",
+  "title": "怪兽烈传 奥雷卡战斗",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/激战奥雷卡 (2014)",
+  "season": 1,
+  "episode": 50,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "激战奥雷卡 第50话 飒的决心",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-12-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep32068",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 691000
+      },
+      "episode": 50,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 50,
+        "ep_id": 32068,
+        "cid": 64887922,
+        "bvid": "BV18U4y1u71F",
+        "season_id": 1726,
+        "title": "50",
+        "long_title": "飒的决心",
+        "duration_ms": 691000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

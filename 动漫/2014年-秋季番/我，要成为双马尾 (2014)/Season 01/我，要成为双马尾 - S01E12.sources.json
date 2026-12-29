@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c1e08b61913d",
+  "title": "我，要成为双马尾",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/我，要成为双马尾 (2014)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我，要成为双马尾。 第12话 双马尾哟永垂不朽",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-12-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep27895",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1426000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 27895,
+        "cid": 2814593,
+        "bvid": "BV15x411N7hd",
+        "season_id": 324,
+        "title": "12",
+        "long_title": "双马尾哟永垂不朽",
+        "duration_ms": 1426000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

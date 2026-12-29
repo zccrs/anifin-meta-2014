@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0e0490c72e43",
+  "title": "功夫兔与菜包狗",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/功夫兔与菜包狗 (2014)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "功夫兔与菜包狗 第5话 噩梦历险记",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-05-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep6564",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 483000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 6564,
+        "cid": 1582591,
+        "bvid": "BV1wx411T7vK",
+        "season_id": 349,
+        "title": "5",
+        "long_title": "噩梦历险记",
+        "duration_ms": 483000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

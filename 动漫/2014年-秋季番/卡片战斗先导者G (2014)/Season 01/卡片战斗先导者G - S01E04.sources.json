@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "4105808532d5",
+  "title": "卡片战斗先导者G",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/卡片战斗先导者G (2014)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "卡片战斗先导者G 04",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1mJcFzYEFH",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "啥也不是vg",
+        "play": 1873,
+        "duration_ms": 1695000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1mJcFzYEFH",
+        "title": "卡片战斗先导者G 04",
+        "long_title": "",
+        "duration_ms": 1695000,
+        "author": "啥也不是vg",
+        "play": 1873
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

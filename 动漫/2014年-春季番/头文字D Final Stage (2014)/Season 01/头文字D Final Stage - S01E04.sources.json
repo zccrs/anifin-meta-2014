@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "7815a4c593b7",
+  "title": "头文字D Final Stage",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/头文字D Final Stage (2014)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "头文字D Final Stage 第4话 Act.4 梦想",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-05-16",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep403599",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1642000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 403599,
+        "cid": 338966877,
+        "bvid": "BV1w64y1m7HA",
+        "season_id": 212,
+        "title": "4",
+        "long_title": "Act.4 梦想",
+        "duration_ms": 1642000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

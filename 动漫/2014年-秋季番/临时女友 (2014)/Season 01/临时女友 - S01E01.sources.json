@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "2e65ad8686d8",
+  "title": "临时女友",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/临时女友 (2014)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【10月】临时女友 01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Jx411P7PM",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "哔哩哔哩番剧",
+        "play": 1553088,
+        "duration_ms": 1464000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Jx411P7PM",
+        "title": "【10月】临时女友 01",
+        "long_title": "",
+        "duration_ms": 1464000,
+        "author": "哔哩哔哩番剧",
+        "play": 1553088
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

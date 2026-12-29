@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "ce2719163c53",
+  "title": "女神异闻录4 黄金版",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/女神异闻录4 黄金版 (2014)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "女神异闻录4：黄金版 第8话 Not So Holy Christmas Eve",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-05-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep818177",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1459000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 818177,
+        "cid": 1474663884,
+        "bvid": "BV1bf421f7h2",
+        "season_id": 47543,
+        "title": "8",
+        "long_title": "Not So Holy Christmas Eve",
+        "duration_ms": 1459000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

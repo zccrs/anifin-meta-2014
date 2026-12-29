@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "881200994904",
+  "title": "四月是你的谎言",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/四月是你的谎言 (2014)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "四月是你的谎言 第19话 再见了 英雄",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-02-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep80037",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1379000
+      },
+      "episode": 19,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 19,
+        "ep_id": 80037,
+        "cid": 233732852,
+        "bvid": "BV1rx411A7WU",
+        "season_id": 1699,
+        "title": "19",
+        "long_title": "再见了 英雄",
+        "duration_ms": 1379000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

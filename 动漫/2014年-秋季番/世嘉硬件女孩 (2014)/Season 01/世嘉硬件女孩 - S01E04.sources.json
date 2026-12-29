@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b17439537d0a",
+  "title": "世嘉硬件女孩",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/世嘉硬件女孩 (2014)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "世嘉硬件女孩 第4话 【世嘉女孩】太空频道5【跳了一下】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-10-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep6074",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 681000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 6074,
+        "cid": 2537494,
+        "bvid": "BV1sx411P7Ed",
+        "season_id": 321,
+        "title": "4",
+        "long_title": "【世嘉女孩】太空频道5【跳了一下】",
+        "duration_ms": 681000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

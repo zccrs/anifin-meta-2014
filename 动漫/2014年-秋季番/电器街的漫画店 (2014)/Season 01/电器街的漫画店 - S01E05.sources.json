@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c7d4226ea886",
+  "title": "电器街的漫画店",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/电器街的漫画店 (2014)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "电器街的漫画店 第5话 春天的裙底风光/I am Rain/喧嚣",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-10-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep6396",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1410478
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 6396,
+        "cid": 93411733,
+        "bvid": "BV1xx411P7r7",
+        "season_id": 282,
+        "title": "5",
+        "long_title": "春天的裙底风光/I am Rain/喧嚣",
+        "duration_ms": 1410478
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "0d87424c622f",
+  "title": "别放精神线",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/别放精神线 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【官方】12天的便秘偏偏在这个时候好了？【别放精神线】EP. 1-2",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1sX4y1A72f",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "噜噜啦啦工作室",
+        "play": 21642,
+        "duration_ms": 842000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1sX4y1A72f",
+        "title": "【官方】12天的便秘偏偏在这个时候好了？【别放精神线】EP. 1-2",
+        "long_title": "",
+        "duration_ms": 842000,
+        "author": "噜噜啦啦工作室",
+        "play": 21642
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

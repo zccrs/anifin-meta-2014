@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c1e08b61913d",
+  "title": "我，要成为双马尾",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/我，要成为双马尾 (2014)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我，要成为双马尾。 第10话 为什么！？我，状态超差",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-12-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep25546",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1456000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 25546,
+        "cid": 2748791,
+        "bvid": "BV1Px411N7FW",
+        "season_id": 324,
+        "title": "10",
+        "long_title": "为什么！？我，状态超差",
+        "duration_ms": 1456000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

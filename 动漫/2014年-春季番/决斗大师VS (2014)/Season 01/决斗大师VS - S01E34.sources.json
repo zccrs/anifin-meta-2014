@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "6142488894e7",
+  "title": "决斗大师VS",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/决斗大师VS (2014)",
+  "season": 1,
+  "episode": 34,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "决斗大师VS 第34话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-10-16",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep252649",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1474873
+      },
+      "episode": 34,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 34,
+        "ep_id": 252649,
+        "cid": 58928954,
+        "bvid": "BV13R4y1b7Fk",
+        "season_id": 4186,
+        "title": "34",
+        "long_title": "",
+        "duration_ms": 1474873
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

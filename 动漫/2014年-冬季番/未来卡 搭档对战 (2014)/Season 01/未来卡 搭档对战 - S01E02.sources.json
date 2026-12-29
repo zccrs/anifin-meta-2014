@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "38c2247e56f2",
+  "title": "未来卡 搭档对战",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/未来卡 搭档对战 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4月/熟肉】未来卡搭档对战 Ｘ 第02話【荣耀时空字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1xx411S7AG",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "Tester-提斯特",
+        "play": 72265,
+        "duration_ms": 1495000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1xx411S7AG",
+        "title": "【4月/熟肉】未来卡搭档对战 Ｘ 第02話【荣耀时空字幕】",
+        "long_title": "",
+        "duration_ms": 1495000,
+        "author": "Tester-提斯特",
+        "play": 72265
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

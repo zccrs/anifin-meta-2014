@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "f98746102394",
+  "title": "战国BASARA Judge End",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/战国BASARA Judge End (2014)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "战国BASARA Judge End 第1话 诀别",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-07-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep29232",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1380000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 29232,
+        "cid": 1919954,
+        "bvid": "BV1Xx411T7Ve",
+        "season_id": 1592,
+        "title": "1",
+        "long_title": "诀别",
+        "duration_ms": 1380000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

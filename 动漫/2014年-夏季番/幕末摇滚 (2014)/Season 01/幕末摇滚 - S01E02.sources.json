@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b1d1dbdab3eb",
+  "title": "幕末摇滚",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/幕末摇滚 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "幕末Rock 第2话 最高爱护（Top Idol）大闹雷舞吧！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-07-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep37",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 37,
+        "cid": 14935021,
+        "bvid": "BV1144y1a7kJ",
+        "season_id": 9,
+        "title": "2",
+        "long_title": "最高爱护（Top Idol）大闹雷舞吧！",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "49ed7107e7e2",
+  "title": "日本国有铁道公安队",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/日本国有铁道公安队 (2014)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "RAIL WARS!-日本国有铁道公安队- 第5话 不准偷看喔",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-09-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep248167",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1471000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 248167,
+        "cid": 52440508,
+        "bvid": "BV1Sq4y167nx",
+        "season_id": 4078,
+        "title": "5",
+        "long_title": "不准偷看喔",
+        "duration_ms": 1471000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

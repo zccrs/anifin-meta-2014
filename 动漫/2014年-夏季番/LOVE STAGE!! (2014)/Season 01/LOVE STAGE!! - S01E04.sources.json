@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "c56add91bf18",
+  "title": "LOVE STAGE!! 恋爱舞台",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/LOVE STAGE!! (2014)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【LOVE STAGE｜耽 】【4】“好甜 还想要更多”｜忠犬出击 一推就倒",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1n5411W7ei",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "柠檬多点C",
+        "play": 233902,
+        "duration_ms": 115000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1n5411W7ei",
+        "title": "【LOVE STAGE｜耽 】【4】“好甜 还想要更多”｜忠犬出击 一推就倒",
+        "long_title": "",
+        "duration_ms": 115000,
+        "author": "柠檬多点C",
+        "play": 233902
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

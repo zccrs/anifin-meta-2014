@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0dc42f35a028",
+  "title": "正义红师",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/正义红师 (2014)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "正义红师 第13话 P13",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-03-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep84824",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1402000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 84824,
+        "cid": 4315313,
+        "bvid": "BV1ir4y1k7WY",
+        "season_id": 3402,
+        "title": "13",
+        "long_title": "P13",
+        "duration_ms": 1402000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c2e4c04af8ea",
+  "title": "龙娘七七七埋藏的宝藏",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/龙娘七七七埋藏的宝藏 (2014)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "龙娘七七七埋藏的宝藏 第1话 断绝关系，流放海岛",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-04-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4452",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1376446
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 4452,
+        "cid": 80004765,
+        "bvid": "BV1bb411v7zQ",
+        "season_id": 193,
+        "title": "1",
+        "long_title": "断绝关系，流放海岛",
+        "duration_ms": 1376446
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

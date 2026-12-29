@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0b17a01352ff",
+  "title": "恶魔之谜",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/恶魔之谜 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "恶魔之谜 第2话 是什么在胸中？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-05-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep106425",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1422963
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 106425,
+        "cid": 28838661048,
+        "bvid": "BV1Jr4y1k7Sa",
+        "season_id": 4205,
+        "title": "2",
+        "long_title": "是什么在胸中？",
+        "duration_ms": 1422963
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

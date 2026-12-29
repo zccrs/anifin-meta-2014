@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "e70d2531eacd",
+  "title": "每度！浦安铁筋家族",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/每度！浦安铁筋家族 (2014)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "每度！浦安铁筋家族 第3话 辛辣！乌贼男",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-07-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep1178",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 119000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 1178,
+        "cid": 1991118,
+        "bvid": "BV1tx411N7ht",
+        "season_id": 92,
+        "title": "3",
+        "long_title": "辛辣！乌贼男",
+        "duration_ms": 119000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

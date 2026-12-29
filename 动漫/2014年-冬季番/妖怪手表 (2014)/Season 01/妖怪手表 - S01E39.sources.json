@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "840bb40577fd",
+  "title": "妖怪手表",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/妖怪手表 (2014)",
+  "season": 1,
+  "episode": 39,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【生肉】妖怪手表 阴影面 39",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1PS421P7Wk",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "冴_SAE",
+        "play": 3575,
+        "duration_ms": 1486000
+      },
+      "episode": 39,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 39,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1PS421P7Wk",
+        "title": "【生肉】妖怪手表 阴影面 39",
+        "long_title": "",
+        "duration_ms": 1486000,
+        "author": "冴_SAE",
+        "play": 3575
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

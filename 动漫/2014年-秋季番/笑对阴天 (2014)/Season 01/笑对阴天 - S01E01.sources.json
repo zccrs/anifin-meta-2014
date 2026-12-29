@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "d6c9be33d1ed",
+  "title": "笑对阴天",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/笑对阴天 (2014)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "笑对阴天 第1话 三兄弟，立于昙天之下",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-08-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep113978",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1373000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 113978,
+        "cid": 21456372,
+        "bvid": "BV1vx411p7wf",
+        "season_id": 4060,
+        "title": "1",
+        "long_title": "三兄弟，立于昙天之下",
+        "duration_ms": 1373000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

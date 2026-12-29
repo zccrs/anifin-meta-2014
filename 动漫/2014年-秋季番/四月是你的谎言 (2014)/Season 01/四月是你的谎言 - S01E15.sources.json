@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "881200994904",
+  "title": "四月是你的谎言",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/四月是你的谎言 (2014)",
+  "season": 1,
+  "episode": 15,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "四月是你的谎言 第15话 骗子",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-01-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep80033",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1387000
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 80033,
+        "cid": 233153645,
+        "bvid": "BV1Ex411A7nZ",
+        "season_id": 1699,
+        "title": "15",
+        "long_title": "骗子",
+        "duration_ms": 1387000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

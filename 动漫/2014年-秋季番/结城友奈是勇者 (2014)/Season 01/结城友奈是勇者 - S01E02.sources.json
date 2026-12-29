@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9d18536838eb",
+  "title": "结城友奈是勇者",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/结城友奈是勇者 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "结城友奈是勇者 鹫尾须美之章&勇者之章 第2话 朋友",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-10-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep115227",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1467000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 115227,
+        "cid": 24992617,
+        "bvid": "BV1Px411g7fn",
+        "season_id": 6448,
+        "title": "2",
+        "long_title": "朋友",
+        "duration_ms": 1467000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

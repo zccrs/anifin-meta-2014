@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "5c1051dbe3bc",
+  "title": "龙收藏",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/龙收藏 (2014)",
+  "season": 1,
+  "episode": 51,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "龙收藏 第51话 拿出精力来吧！肉类狂热者！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-06-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep90646",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 690195
+      },
+      "episode": 51,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 51,
+        "ep_id": 90646,
+        "cid": 64888366,
+        "bvid": "BV17h41147E2",
+        "season_id": 5034,
+        "title": "51",
+        "long_title": "拿出精力来吧！肉类狂热者！",
+        "duration_ms": 690195
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

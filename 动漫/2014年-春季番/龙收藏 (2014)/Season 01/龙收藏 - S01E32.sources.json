@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "5c1051dbe3bc",
+  "title": "龙收藏",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/龙收藏 (2014)",
+  "season": 1,
+  "episode": 32,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "龙收藏 第32话 气愤气愤的帕比！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-06-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep90608",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 690153
+      },
+      "episode": 32,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 32,
+        "ep_id": 90608,
+        "cid": 64887829,
+        "bvid": "BV1hg411N7iq",
+        "season_id": 5034,
+        "title": "32",
+        "long_title": "气愤气愤的帕比！",
+        "duration_ms": 690153
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

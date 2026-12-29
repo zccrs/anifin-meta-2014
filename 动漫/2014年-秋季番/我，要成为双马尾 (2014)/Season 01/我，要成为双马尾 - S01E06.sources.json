@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c1e08b61913d",
+  "title": "我，要成为双马尾",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/我，要成为双马尾 (2014)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我，要成为双马尾。 第6话 完全解放！黄马尾",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-11-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep16304",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1456000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 16304,
+        "cid": 2610144,
+        "bvid": "BV1Ux411P7eR",
+        "season_id": 324,
+        "title": "6",
+        "long_title": "完全解放！黄马尾",
+        "duration_ms": 1456000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

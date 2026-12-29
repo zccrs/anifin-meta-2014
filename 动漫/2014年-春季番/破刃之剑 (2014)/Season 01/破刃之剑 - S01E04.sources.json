@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "852ade5f05f5",
+  "title": "破刃之剑",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/破刃之剑 (2014)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "破刃之剑 第4话 近接戦闘",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-07-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep97905",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1437000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 97905,
+        "cid": 44935116,
+        "bvid": "BV1Lf4y1M7rV",
+        "season_id": 3807,
+        "title": "4",
+        "long_title": "近接戦闘",
+        "duration_ms": 1437000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

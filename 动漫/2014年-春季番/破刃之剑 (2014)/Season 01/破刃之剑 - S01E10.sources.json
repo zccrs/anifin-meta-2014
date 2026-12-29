@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "852ade5f05f5",
+  "title": "破刃之剑",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/破刃之剑 (2014)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "破刃之剑 第10话 神速無双",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-07-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep97911",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1441000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 97911,
+        "cid": 44935598,
+        "bvid": "BV14T4y1R7Lr",
+        "season_id": 3807,
+        "title": "10",
+        "long_title": "神速無双",
+        "duration_ms": 1441000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

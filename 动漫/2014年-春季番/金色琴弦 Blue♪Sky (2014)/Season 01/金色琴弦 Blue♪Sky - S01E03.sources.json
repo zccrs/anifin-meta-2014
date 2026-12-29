@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "981b26937757",
+  "title": "金色琴弦 Blue♪Sky",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/金色琴弦 Blue♪Sky (2014)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "金色琴弦 Blue♪Sky 第3话 实验是旋律",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-09-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4091",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1380136
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 4091,
+        "cid": 23162963,
+        "bvid": "BV1x3411t7wV",
+        "season_id": 169,
+        "title": "3",
+        "long_title": "实验是旋律",
+        "duration_ms": 1380136
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

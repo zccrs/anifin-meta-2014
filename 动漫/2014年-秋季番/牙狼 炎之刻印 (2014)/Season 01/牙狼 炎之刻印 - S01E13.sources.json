@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "d7ef806c62cb",
+  "title": "牙狼 炎之刻印",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/牙狼 炎之刻印 (2014)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "牙狼 -炎之刻印- 第13话 彷徨−BURNING ASHES−",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-12-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep81500",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1440000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 81500,
+        "cid": 5301715,
+        "bvid": "BV1Zx411w7wS",
+        "season_id": 3209,
+        "title": "13",
+        "long_title": "彷徨−BURNING ASHES−",
+        "duration_ms": 1440000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

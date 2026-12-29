@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "3a20244ac17c",
+  "title": "三坪房间的侵略者!_",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-夏季番/三坪房间的侵略者!_ (2014)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "三坪房间的侵略者！ 第10话 地底帝国VS太阳部队!?",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-03-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep197988",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1436000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 197988,
+        "cid": 32971985,
+        "bvid": "BV1AL411M7Ca",
+        "season_id": 4120,
+        "title": "10",
+        "long_title": "地底帝国VS太阳部队!?",
+        "duration_ms": 1436000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

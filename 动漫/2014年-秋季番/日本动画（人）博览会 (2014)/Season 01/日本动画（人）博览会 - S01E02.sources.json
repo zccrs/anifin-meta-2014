@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "45cb6afd37ca",
+  "title": "日本动画（人）博览会",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-秋季番/日本动画（人）博览会 (2014)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【日本アニメ(ーター)見本市】第02话 HILL CLIMB GIRL",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Fx411q7zq",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小犬妹子",
+        "play": 2480,
+        "duration_ms": 438000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Fx411q7zq",
+        "title": "【日本アニメ(ーター)見本市】第02话 HILL CLIMB GIRL",
+        "long_title": "",
+        "duration_ms": 438000,
+        "author": "小犬妹子",
+        "play": 2480
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

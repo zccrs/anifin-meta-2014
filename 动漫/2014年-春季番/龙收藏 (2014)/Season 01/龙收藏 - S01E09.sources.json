@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "5c1051dbe3bc",
+  "title": "龙收藏",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/龙收藏 (2014)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "龙收藏 第9话 似乎有遇难者！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-06-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep90558",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 689918
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 90558,
+        "cid": 64887245,
+        "bvid": "BV12P4y1G7q4",
+        "season_id": 5034,
+        "title": "9",
+        "long_title": "似乎有遇难者！",
+        "duration_ms": 689918
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

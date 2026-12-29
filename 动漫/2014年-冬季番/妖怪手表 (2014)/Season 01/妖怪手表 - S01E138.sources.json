@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "840bb40577fd",
+  "title": "妖怪手表",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/妖怪手表 (2014)",
+  "season": 1,
+  "episode": 138,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【日语中字】妖怪手表 第138集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1HWby6iELB",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "无尽的世界Endless",
+        "play": 4753,
+        "duration_ms": 2010000
+      },
+      "episode": 138,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 138,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1HWby6iELB",
+        "title": "【日语中字】妖怪手表 第138集",
+        "long_title": "",
+        "duration_ms": 2010000,
+        "author": "无尽的世界Endless",
+        "play": 4753
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

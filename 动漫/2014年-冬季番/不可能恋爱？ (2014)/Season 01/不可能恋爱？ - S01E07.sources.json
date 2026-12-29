@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9c19f844d603",
+  "title": "不可能恋爱？",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-冬季番/不可能恋爱？ (2014)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "不可能恋爱 第7话 《不可能恋爱？》第七话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep6674",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 485075
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 6674,
+        "cid": 1807163,
+        "bvid": "BV1tx411T7xt",
+        "season_id": 359,
+        "title": "7",
+        "long_title": "《不可能恋爱？》第七话",
+        "duration_ms": 485075
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
