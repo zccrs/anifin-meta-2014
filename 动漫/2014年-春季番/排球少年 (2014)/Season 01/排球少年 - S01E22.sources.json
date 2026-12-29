@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "6e10e6ee6705",
+  "title": "排球少年",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/排球少年 (2014)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "排球少年！！ 第22话 进化",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-07-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep279762",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1455000
+      },
+      "episode": 22,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 22,
+        "ep_id": 279762,
+        "cid": 109419155,
+        "bvid": "BV1Sb4y1t7K1",
+        "season_id": 2727,
+        "title": "22",
+        "long_title": "进化",
+        "duration_ms": 1455000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

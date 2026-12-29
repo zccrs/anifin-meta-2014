@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "6e10e6ee6705",
+  "title": "排球少年",
+  "year": "2014",
+  "tmdb": "",
+  "path": "动漫/2014年-春季番/排球少年 (2014)",
+  "season": 1,
+  "episode": 25,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "排球少年！！ 第25话 第三天",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-07-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep279765",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1439000
+      },
+      "episode": 25,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 25,
+        "ep_id": 279765,
+        "cid": 109421281,
+        "bvid": "BV1hh41147Rh",
+        "season_id": 2727,
+        "title": "25",
+        "long_title": "第三天",
+        "duration_ms": 1439000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
